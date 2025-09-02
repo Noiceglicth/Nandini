@@ -1,0 +1,124 @@
+<html>
+    <head>
+        <title>Form with table</title>
+    </head>
+    <body>
+        <h1>Table and form example</h1>
+        <form method="post" oninput="x.value = parseInt(type.value)*parseInt(duration.value)"><center>
+            <table border="1" width="60%" cellpadding="5px">
+                <tr>
+                    <th colspan="2" style="font-size:30px;color:darkblue;background-color: bisque;">Registration Form</th>
+                </tr>
+                <tr>
+                    <td><label>Student Name : </label></td>
+                    <td><input type="text" name="studen name "/></td>
+                </tr>
+                <tr>
+                    <td><label>Father's Name :</label></td>
+                    <td><input type="text" name="Father"></td>
+                </tr>
+                <tr>
+                    <td><label>Mother's Name :</label></td>
+                    <td><input type="text" pattern=".{5,}" autocomplete="off" title="minimum 5 caharater required" name="Mother"></td>
+                </tr>
+                <tr>
+                    <td><label>Date of Birth :</label></td>
+                    <td><input type="date" name="Date"></td>
+                </tr>
+                <tr>
+                    <td><label>Gender :</label></td>
+                    <td><label>Male</label><input type="radio" value="Male" name="male"><label>Female</label><input type="radio" value="Female" name="male"></td>
+                </tr>
+                <tr>
+                    <td><label>Email :</label></td>
+                    <td><input type="email" name="Email" multiple></td>
+                </tr>
+                <tr>
+                    <td><label>Mobile no :</label></td>
+                    <td><input type="tel" maxlength="10"></td>
+                </tr>
+                <tr>
+                    <td><label>Address :</label></td>
+                    <td><textarea rows="4" style="height: 15px; width: 189px;" ></textarea></td>
+                </tr>
+                <tr>
+                    <td><label>State :</label></td>
+                    <td><input type="text" name="S"></td>
+                </tr>
+                <tr>
+                    <td><label>City :</label></td>
+                    <td><input type="text" name="C"></td>
+                </tr>
+                <tr>
+                   <td> <label for="country_code">Country code:</label></td>
+ <td> <input type="text" id="country_code" name="country_code"
+  pattern="[A-Za-z]{3}" title="Three letter country code"></td>
+                </tr>
+                         <tr>
+                    <td><label name="Payment">Payment List : </label></td>
+                    <td><input type="text" name="payment" list="paymentlist">
+                    <datalist id="paymentlist">
+                        <option>------ select------</option>
+                        <option>Cash on delivery</option>
+                        <option>Net banking</option>
+                        <option>Online banking</option>
+                        <option>G-pay</option>
+                    </datalist>
+                    </td>
+                </tr>
+                
+                <tr>
+                    <td>
+                        <Label>
+                            Membership Type:
+
+                        </Label>
+                    </td>
+                    <td>
+                        <select name="type"> 
+                            <option value="400">
+                                Gold-$400
+                            </option>  
+                            <option value="500">
+                                Silver-$500
+                            </option>         
+                            <option value="600">
+                                Platinum-$600
+                            </option>           
+
+                        </select>                     
+
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label>
+                            Duration
+                        </label>
+                    </td>
+                    <td>
+                        <input type="number" value="0" name="duration" min="1" max="5">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                    <label>
+                        Annual Payment Fees :
+                    
+                    </label>
+                    </td>
+                    <td>
+                        <output name="x" for="type Duration">
+
+                        </output> 
+                    </td>
+                </tr>
+                <tr>
+                    <td><label>&nbsp;</label></td>
+                    <td><input type="submit" value="submit" style="width:200px;height:50px;color:red;background-color: lightcyan;font-size: 30px;"></td>
+                </tr>
+
+            </center></table>
+        </form>
+    </body>
+</html>
